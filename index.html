@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Dashboard - DevUI-Dark</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <div class="dashboard-container">
+    <!-- Header Section -->
+    <header class="dashboard-header">
+      <div class="header-content">
+        <h1 class="header-title">Student Dashboard</h1>
+        <div class="header-actions">
+          <button class="action-button">
+            <svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" />
+            </svg>
+            Notifications
+          </button>
+          <div class="user-avatar">
+            <img src="https://via.placeholder.com/32x32/3B82F6/FFFFFF?text=JD" alt="Student Avatar">
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Dashboard Grid -->
+    <main class="dashboard-main">
+      <!-- Progress Overview Cards -->
+      <section class="progress-section">
+        <div class="section-header">
+          <h2 class="section-title">Progress Overview</h2>
+          <button class="view-all-button">View All</button>
+        </div>
+        <div class="progress-grid">
+          <div class="progress-card">
+            <div class="progress-icon">
+              <svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+              </svg>
+            </div>
+            <div class="progress-content">
+              <h3 class="progress-title">Overall GPA</h3>
+              <div class="progress-value">3.8</div>
+              <div class="progress-change positive">+0.2 this semester</div>
+            </div>
+          </div>
+
+          <div class="progress-card">
+            <div class="progress-icon">
+              <svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+              </svg>
+            </div>
+            <div class="progress-content">
+              <h3 class="progress-title">Courses Completed</h3>
+              <div class="progress-value">12/16</div>
+              <div class="progress-change">75% complete</div>
+            </div>
+          </div>
+
+          <div class="progress-card">
+            <div class="progress-icon">
+              <svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" />
+              </svg>
+            </div>
+            <div class="progress-content">
+              <h3 class="progress-title">Assignments Due</h3>
+              <div class="progress-value">3</div>
+              <div class="progress-change urgent">This week</div>
+            </div>
+          </div>
+
+          <div class="progress-card">
+            <div class="progress-icon">
+              <svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z" />
+                <path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z" />
+              </svg>
+            </div>
+            <div class="progress-content">
+              <h3 class="progress-title">Study Hours</h3>
+              <div class="progress-value">24h</div>
+              <div class="progress-change">This week</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Active Courses Section -->
+      <section class="courses-section">
+        <div class="section-header">
+          <h2 class="section-title">Active Courses</h2>
+          <button class="view-all-button">View All</button>
+        </div>
+        <div class="courses-grid">
+          <div class="course-card">
+            <div class="course-header">
+              <div class="course-avatar">
+                <svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                </svg>
+              </div>
+              <div class="course-info">
+                <h3 class="course-title">Advanced Mathematics</h3>
+                <div class="course-meta">
+                  <span class="course-code">MATH 301</span>
+                  <span class="course-instructor">Prof. Johnson</span>
+                </div>
+              </div>
+              <div class="course-status">
+                <div class="status-dot active"></div>
+                <span class="status-text">Active</span>
+              </div>
+            </div>
+            <div class="course-progress">
+              <div class="progress-bar">
+                <div class="progress-fill" style="width: 75%"></div>
+              </div>
+              <span class="progress-text">75% Complete</span>
+            </div>
+            <div class="course-actions">
+              <button class="course-button primary">Continue Lesson</button>
+              <button class="course-button secondary">View Grades</button>
+            </div>
+          </div>
+
+          <div class="course-card">
+            <div class="course-header">
+              <div class="course-avatar">
+                <svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M9.4 16.6L4.8 12l1.4-1.4 5.6 5.6 5.6-5.6 1.4 1.4-7 7z" />
+                </svg>
+              </div>
+              <div class="course-info">
+                <h3 class="course-title">Computer Science</h3>
+                <div class="course-meta">
+                  <span class="course-code">CS 201</span>
+                  <span class="course-instructor">Prof. Smith</span>
+                </div>
+              </div>
+              <div class="course-status">
+                <div class="status-dot active"></div>
+                <span class="status-text">Active</span>
+              </div>
+            </div>
+            <div class="course-progress">
+              <div class="progress-bar">
+                <div class="progress-fill" style="width: 60%"></div>
+              </div>
+              <span class="progress-text">60% Complete</span>
+            </div>
+            <div class="course-actions">
+              <button class="course-button primary">Continue Lesson</button>
+              <button class="course-button secondary">View Grades</button>
+            </div>
+          </div>
+
+          <div class="course-card">
+            <div class="course-header">
+              <div class="course-avatar">
+                <svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" />
+                </svg>
+              </div>
+              <div class="course-info">
+                <h3 class="course-title">Physics Lab</h3>
+                <div class="course-meta">
+                  <span class="course-code">PHYS 101L</span>
+                  <span class="course-instructor">Prof. Davis</span>
+                </div>
+              </div>
+              <div class="course-status">
+                <div class="status-dot active"></div>
+                <span class="status-text">Active</span>
+              </div>
+            </div>
+            <div class="course-progress">
+              <div class="progress-bar">
+                <div class="progress-fill" style="width: 45%"></div>
+              </div>
+              <span class="progress-text">45% Complete</span>
+            </div>
+            <div class="course-actions">
+              <button class="course-button primary">Continue Lesson</button>
+              <button class="course-button secondary">View Grades</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Charts and Analytics Section -->
+      <section class="analytics-section">
+        <div class="section-header">
+          <h2 class="section-title">Performance Analytics</h2>
+          <div class="time-filter">
+            <button class="filter-button active">Week</button>
+            <button class="filter-button">Month</button>
+            <button class="filter-button">Semester</button>
+          </div>
+        </div>
+        <div class="analytics-grid">
+          <div class="chart-card">
+            <h3 class="chart-title">Study Time Distribution</h3>
+            <div class="chart-container">
+              <canvas id="studyTimeChart" width="300" height="200"></canvas>
+            </div>
+          </div>
+
+          <div class="chart-card">
+            <h3 class="chart-title">Grade Trends</h3>
+            <div class="chart-container">
+              <canvas id="gradeTrendsChart" width="300" height="200"></canvas>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Assignments and Deadlines Section -->
+      <section class="assignments-section">
+        <div class="section-header">
+          <h2 class="section-title">Current Assignments</h2>
+          <button class="view-all-button">View All</button>
+        </div>
+        <div class="assignments-list">
+          <div class="assignment-item">
+            <div class="assignment-priority high"></div>
+            <div class="assignment-content">
+              <h3 class="assignment-title">Calculus Final Project</h3>
+              <div class="assignment-meta">
+                <span class="assignment-course">MATH 301</span>
+                <span class="assignment-deadline">Due: Dec 15, 2024</span>
+              </div>
+              <div class="assignment-progress">
+                <div class="progress-bar">
+                  <div class="progress-fill" style="width: 30%"></div>
+                </div>
+                <span class="progress-text">30% Complete</span>
+              </div>
+            </div>
+            <div class="assignment-actions">
+              <button class="assignment-button">Continue</button>
+              <button class="assignment-button secondary">Submit</button>
+            </div>
+          </div>
+
+          <div class="assignment-item">
+            <div class="assignment-priority medium"></div>
+            <div class="assignment-content">
+              <h3 class="assignment-title">Programming Assignment #5</h3>
+              <div class="assignment-meta">
+                <span class="assignment-course">CS 201</span>
+                <span class="assignment-deadline">Due: Dec 12, 2024</span>
+              </div>
+              <div class="assignment-progress">
+                <div class="progress-bar">
+                  <div class="progress-fill" style="width: 80%"></div>
+                </div>
+                <span class="progress-text">80% Complete</span>
+              </div>
+            </div>
+            <div class="assignment-actions">
+              <button class="assignment-button">Continue</button>
+              <button class="assignment-button secondary">Submit</button>
+            </div>
+          </div>
+
+          <div class="assignment-item">
+            <div class="assignment-priority low"></div>
+            <div class="assignment-content">
+              <h3 class="assignment-title">Physics Lab Report</h3>
+              <div class="assignment-meta">
+                <span class="assignment-course">PHYS 101L</span>
+                <span class="assignment-deadline">Due: Dec 18, 2024</span>
+              </div>
+              <div class="assignment-progress">
+                <div class="progress-bar">
+                  <div class="progress-fill" style="width: 15%"></div>
+                </div>
+                <span class="progress-text">15% Complete</span>
+              </div>
+            </div>
+            <div class="assignment-actions">
+              <button class="assignment-button">Continue</button>
+              <button class="assignment-button secondary">Submit</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Recent Achievements Section -->
+      <section class="achievements-section">
+        <div class="section-header">
+          <h2 class="section-title">Recent Achievements</h2>
+          <button class="view-all-button">View All</button>
+        </div>
+        <div class="achievements-grid">
+          <div class="achievement-card">
+            <div class="achievement-icon">
+              <svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+              </svg>
+            </div>
+            <div class="achievement-content">
+              <h3 class="achievement-title">Perfect Score</h3>
+              <p class="achievement-description">Aced the Calculus midterm exam</p>
+              <span class="achievement-date">2 days ago</span>
+            </div>
+          </div>
+
+          <div class="achievement-card">
+            <div class="achievement-icon">
+              <svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" />
+              </svg>
+            </div>
+            <div class="achievement-content">
+              <h3 class="achievement-title">Streak Master</h3>
+              <p class="achievement-description">7 days of consistent study time</p>
+              <span class="achievement-date">1 week ago</span>
+            </div>
+          </div>
+
+          <div class="achievement-card">
+            <div class="achievement-icon">
+              <svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+              </svg>
+            </div>
+            <div class="achievement-content">
+              <h3 class="achievement-title">Early Bird</h3>
+              <p class="achievement-description">Completed assignment 2 days early</p>
+              <span class="achievement-date">3 days ago</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
