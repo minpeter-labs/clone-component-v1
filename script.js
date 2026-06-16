@@ -166,7 +166,7 @@ class DashboardManager {
         // Create a simple bar chart using canvas
         const data = [4, 6, 3, 8, 5, 7, 2]; // Hours per day
         const days = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
-        const maxValue = Math.max(...data);
+        const maxValue = Math.max(...data, 1);
         
         // Clear canvas
         ctx.clearRect(0, 0, canvas.width, canvas.height);
@@ -233,29 +233,33 @@ class DashboardManager {
             ctx.fillText(maxGrade - i * 20, 15, y + 3);
         }
         
-        // Draw line chart
+        // Compute point coordinates once (guard against single-point data: divisor must be >= 1)
+        const stepDivisor = Math.max(data.length - 1, 1);
+        const points = data.map((value, index) => ({
+            x: 20 + index * ((canvas.width - 40) / stepDivisor),
+            y: 20 + ((maxGrade - value) / maxGrade) * 160
+        }));
+
+        // Draw the connecting line as a single path, then stroke once
         ctx.strokeStyle = '#22C55E';
         ctx.lineWidth = 2;
         ctx.beginPath();
-        
-        data.forEach((value, index) => {
-            const x = 20 + index * ((canvas.width - 40) / (data.length - 1));
-            const y = 20 + ((maxGrade - value) / maxGrade) * 160;
-            
+        points.forEach((point, index) => {
             if (index === 0) {
-                ctx.moveTo(x, y);
+                ctx.moveTo(point.x, point.y);
             } else {
-                ctx.lineTo(x, y);
+                ctx.lineTo(point.x, point.y);
             }
-            
-            // Draw data points
-            ctx.fillStyle = '#22C55E';
+        });
+        ctx.stroke();
+
+        // Draw the data points after the line so their sub-paths do not reset the line path
+        ctx.fillStyle = '#22C55E';
+        points.forEach((point) => {
             ctx.beginPath();
-            ctx.arc(x, y, 4, 0, 2 * Math.PI);
+            ctx.arc(point.x, point.y, 4, 0, 2 * Math.PI);
             ctx.fill();
         });
-        
-        ctx.stroke();
     }
 
     updateCharts() {
